@@ -20,3 +20,4 @@ Wifi
 - [PlatformIO](https://platformio.org)
 - [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html)
 - [Clang-Tidy](https://clang.llvm.org/extra/clang-tidy)
+- [Kicad](https://www.kicad.org) : schémas électroniques
