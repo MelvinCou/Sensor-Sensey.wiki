@@ -3,7 +3,6 @@
 Lora
 
 - [Spécifications techniques](https://resources.lora-alliance.org/technical-specifications)
-- [Bibliothèque compatible](https://registry.platformio.org/libraries/heltecautomation/ESP32_LoRaWAN)
 
 Wifi
 
