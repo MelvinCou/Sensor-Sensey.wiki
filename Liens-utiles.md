@@ -8,7 +8,8 @@ Wifi
 
 # sensor.community
 
-- [enregistrer un appareil](https://devices.sensor.community)
+- [Fabriquer un capteur compatible avec l'API sensor.community](https://sensor.community/en/sensors/dnms)
+- [Enregistrer un appareil](https://devices.sensor.community)
 
 # Outils de développement
 
