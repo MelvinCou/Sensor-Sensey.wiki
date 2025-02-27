@@ -21,3 +21,4 @@ Wifi
 - [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html)
 - [Clang-Tidy](https://clang.llvm.org/extra/clang-tidy)
 - [Kicad](https://www.kicad.org) : schémas électroniques
+- [Lucid](https://lucid.app/lucidchart/cc27f965-4061-410a-aeaa-38405c18e359/edit?viewport_loc=-11%2C-11%2C2388%2C1411%2C0_0&invitationId=inv_bc901cd2-cde3-4556-9c7c-84f3ee424f0d) : schémas divers
