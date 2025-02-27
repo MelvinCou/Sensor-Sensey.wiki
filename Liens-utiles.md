@@ -6,6 +6,10 @@ Lora
 
 Wifi
 
+# sensor.community
+
+- [enregistrer un appareil](https://devices.sensor.community)
+
 # Outils de développement
 
 - [PlatformIO](https://platformio.org)
