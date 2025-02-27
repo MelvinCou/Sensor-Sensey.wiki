@@ -11,6 +11,7 @@ Wifi
 
 - [Fabriquer un capteur compatible avec l'API sensor.community](https://sensor.community/en/sensors/dnms)
 - [Enregistrer un appareil](https://devices.sensor.community)
+- [Héberger sois-même l'API](https://github.com/opendata-stuttgart/feinstaub-api)
 
 # Outils de développement
 
