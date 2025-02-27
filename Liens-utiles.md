@@ -7,6 +7,8 @@ Lora
 
 Wifi
 
+- [API esp32](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/wifi.html)
+
 # sensor.community
 
 - [Fabriquer un capteur compatible avec l'API sensor.community](https://sensor.community/en/sensors/dnms)
