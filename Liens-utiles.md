@@ -15,6 +15,7 @@ Wifi
 - [Documentation API](https://github.com/opendata-stuttgart/meta/wiki/EN-APIs)
 - [Héberger sois-même l'API](https://github.com/opendata-stuttgart/feinstaub-api)
 - [Dashboard Grafana](https://api-rrd.madavi.de:3000/grafana/dashboards)
+- [Sources originales](https://github.com/opendata-stuttgart/sensors-software/tree/beta-esp32-v2)
 
 # Outils de développement
 
