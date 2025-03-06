@@ -5,6 +5,7 @@
 - Dev Kit LoRa HTIT-WB32LA_V3
   - Datasheet : https://resource.heltec.cn/download/WiFi_LoRa_32_V3/HTIT-WB32LA_V3(Rev1.1).pdf 
   - GitHub : https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series
+  - Repo patché : https://github.com/ropg/heltec_esp32_lora_v3
 - Pile rechargeable Li-ion 3.7V 3000mAh
 - Capteur de poussière Waveshare
   - Doc : https://www.waveshare.com/wiki/Dust_Sensor
