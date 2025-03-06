@@ -3,7 +3,8 @@
   - https://lilygo.cc/products/t-beam?variant=43059202719925
   - GitHub : https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series
 - Dev Kit LoRa HTIT-WB32LA_V3
-  - Datasheet : https://resource.heltec.cn/download/WiFi_LoRa_32_V3/HTIT-WB32LA_V3(Rev1.1).pdf 
+  - Datasheet : https://resource.heltec.cn/download/WiFi_LoRa_32_V3/HTIT-WB32LA_V3(Rev1.1).pdf
+  - Documentation : https://docs.heltec.org/en/node/esp32/wifi_lora_32/index.html
   - GitHub : https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series
   - Repo patché : https://github.com/ropg/heltec_esp32_lora_v3
 - Pile rechargeable Li-ion 3.7V 3000mAh
