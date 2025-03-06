@@ -7,6 +7,7 @@
   - Documentation : https://docs.heltec.org/en/node/esp32/wifi_lora_32/index.html
   - GitHub : https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series
   - Repo patché : https://github.com/ropg/heltec_esp32_lora_v3
+  - paramètres de build : https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/blob/master/boards.txt#L373
 - Pile rechargeable Li-ion 3.7V 3000mAh
 - Capteur de poussière Waveshare
   - Doc : https://www.waveshare.com/wiki/Dust_Sensor
