@@ -1,3 +1,9 @@
+# ESP32
+
+- https://www.espressif.com
+- [Framework Arduino](https://docs.arduino.cc/programming)
+- [Simuler l'esp32 avec QEMU](https://github.com/espressif/esp-toolchain-docs/blob/main/qemu/esp32/README.md)
+
 # Protocoles de communication
 
 Lora
