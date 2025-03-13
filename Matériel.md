@@ -12,7 +12,7 @@
 - Capteur de poussière Waveshare
   - Doc : https://www.waveshare.com/wiki/Dust_Sensor
 - Capteur de bruit (?)
-  - J'ai pas trouvé de référence / modèle
+  - https://www.duino.lk/product/inmp441-omnidirectional-microphone-module
 - Capteur de pression GY-BMP280
 - 40x cables mâle-mâle
 - 40x cables femelle-femelle
