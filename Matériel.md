@@ -14,6 +14,7 @@
 - Capteur de bruit (?)
   - https://www.duino.lk/product/inmp441-omnidirectional-microphone-module
   - exemple d'utilisation i2s : https://github.com/atomic14/esp32-i2s-mic-test/tree/main
+  - tutoriel complet : https://dronebotworkshop.com/esp32-i2s
 - Capteur de pression GY-BMP280
 - 40x cables mâle-mâle
 - 40x cables femelle-femelle
