@@ -13,6 +13,7 @@
   - Doc : https://www.waveshare.com/wiki/Dust_Sensor
 - Capteur de bruit (?)
   - https://www.duino.lk/product/inmp441-omnidirectional-microphone-module
+  - exemple d'utilisation i2s : https://github.com/atomic14/esp32-i2s-mic-test/tree/main
 - Capteur de pression GY-BMP280
 - 40x cables mâle-mâle
 - 40x cables femelle-femelle
