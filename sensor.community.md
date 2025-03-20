@@ -1,5 +1,7 @@
 # Fonctionnalités du firmware
 
+Système de traductions
+
 Interface web de configuration
 
 - réseau
