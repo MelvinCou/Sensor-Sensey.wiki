@@ -1,6 +1,6 @@
 ## How plug a breadboard
 
-![breadboard](https://www.google.com/url?sa=i&url=https%3A%2F%2Fforum.arduino.cc%2Ft%2Fcircuit-works-on-breadboard-kills-every-arduino-pro-mini-when-wired-together%2F548755&psig=AOvVaw2J8t9nExCfJcDELNznKbef&ust=1742552972327000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMDQveu5mIwDFQAAAAAdAAAAABAR)
+![breadboard](https://europe1.discourse-cdn.com/arduino/original/4X/0/0/1/001091c67d28930a1f9fe7049828c66aabd6fbef.png)
 
 As you can see on the picture,
 * GND is linked with black wire to the part "-" present on the breadboard
