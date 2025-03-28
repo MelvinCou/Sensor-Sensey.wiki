@@ -1,11 +1,11 @@
-## follow up 1
+## Follow-up 1
 
 on regarde la bonne branche au bon dossier pour l'existant
 
 pas d'attente de rétrocompatibilité complète
 
-rétrocomptilibé du projet :
-  - grandes lignes
+rétrocompatibilité du projet :
+  - grandes lignes (capter et envoyer à une API)
   - configuration à l'exécution
 
 vendre le projet comme une refonte
