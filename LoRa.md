@@ -2,3 +2,15 @@
 
 La bibliothèque est malheureusement incompatible avec le Heltec V3 à cause de son chipset SX1262.
 
+## RadioLib
+
+Essayer avec RadioLib :  
+https://github.com/jgromes/RadioLib/blob/master/examples/SX126x/SX126x_Receive_Blocking/SX126x_Receive_Blocking.ino
+
+Malheureusement sans succès.
+
+## ropg/heltec_esp32_lora_v3
+
+Version patchée.
+
+Exemple : https://github.com/ropg/heltec_esp32_lora_v3/blob/main/examples/LoRa_rx_tx/LoRa_rx_tx.ino
