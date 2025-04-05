@@ -9,6 +9,8 @@ Voir issue https://github.com/sandeepmistry/arduino-LoRa/issues/667
 Essayer avec RadioLib :  
 https://github.com/jgromes/RadioLib/blob/master/examples/SX126x/SX126x_PingPong/SX126x_PingPong.ino
 
++ détection automatique du soc https://github.com/radiolib-org/RadioBoards
+
 Malheureusement sans succès.
 
 ## ropg/heltec_esp32_lora_v3
