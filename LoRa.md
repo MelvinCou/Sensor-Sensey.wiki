@@ -7,7 +7,7 @@ Voir issue https://github.com/sandeepmistry/arduino-LoRa/issues/667
 ## jgromes/RadioLib
 
 Essayer avec RadioLib :  
-https://github.com/jgromes/RadioLib/blob/master/examples/SX126x/SX126x_Receive_Blocking/SX126x_Receive_Blocking.ino
+https://github.com/jgromes/RadioLib/blob/master/examples/SX126x/SX126x_PingPong/SX126x_PingPong.ino
 
 Malheureusement sans succès.
 
