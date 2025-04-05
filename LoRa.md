@@ -2,6 +2,8 @@
 
 La bibliothèque est malheureusement incompatible avec le Heltec V3 à cause de son chipset SX1262.
 
+Voir issue https://github.com/sandeepmistry/arduino-LoRa/issues/667
+
 ## RadioLib
 
 Essayer avec RadioLib :  
