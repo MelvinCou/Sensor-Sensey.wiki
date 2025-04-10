@@ -18,8 +18,10 @@ Wifi
 
 - [Fabriquer un capteur compatible avec l'API sensor.community](https://sensor.community/en/sensors/dnms)
 - [Enregistrer un appareil](https://devices.sensor.community)
-- [Documentation API](https://github.com/opendata-stuttgart/meta/wiki/EN-APIs)
-- [Héberger sois-même l'API](https://github.com/opendata-stuttgart/feinstaub-api)
+- API
+  - [Documentation API](https://github.com/opendata-stuttgart/meta/wiki/EN-APIs)
+  - [API pour envoyer les données](https://api.sensor.community/v1/push-sensor-data)
+  - [Héberger sois-même l'API](https://github.com/opendata-stuttgart/feinstaub-api)
 - [Dashboard Grafana](https://api-rrd.madavi.de:3000/grafana/dashboards)
 - [Sources originales](https://github.com/opendata-stuttgart/sensors-software/tree/beta-esp32-v2)
 
