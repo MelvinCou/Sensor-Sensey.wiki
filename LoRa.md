@@ -1,6 +1,10 @@
 Présentation du LoRa : http://genelaix.free.fr/IMG/pdf/presentation_lora_lorawan.pdf
 
-## Problème
+## Contraintes
+
+- le taux d’utilisation ne doit pas excéder 1% => [source](https://airicom.com/blog/lorawan-un-reseau-basse-consommation-et-grande-portee-pour-les-objets-connectes/)
+
+## Problème sur la carte Heltec V3
 
 La bibliothèque est malheureusement incompatible avec le Heltec V3 à cause de son chipset SX1262.
 
