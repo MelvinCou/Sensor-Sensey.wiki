@@ -9,6 +9,7 @@
 Lora
 
 - [Spécifications techniques](https://resources.lora-alliance.org/technical-specifications)
+- Formats des données : [Protobuf](https://jpa.kapsi.fi/nanopb/docs/concepts.html)
 
 Wifi
 
