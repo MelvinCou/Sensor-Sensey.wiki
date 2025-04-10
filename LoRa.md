@@ -1,3 +1,5 @@
+Présentation du LoRa : http://genelaix.free.fr/IMG/pdf/presentation_lora_lorawan.pdf
+
 ## Problème
 
 La bibliothèque est malheureusement incompatible avec le Heltec V3 à cause de son chipset SX1262.
