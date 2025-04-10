@@ -3,6 +3,8 @@ Présentation du LoRa : http://genelaix.free.fr/IMG/pdf/presentation_lora_lorawa
 ## Contraintes
 
 - le taux d’utilisation ne doit pas excéder 1% => [source](https://airicom.com/blog/lorawan-un-reseau-basse-consommation-et-grande-portee-pour-les-objets-connectes/)
+- ne peut pas recevoir et transmettre en même temps
+- tout le monde reçoit s'il utilise la même fréquence
 
 ## Problème sur la carte Heltec V3
 
