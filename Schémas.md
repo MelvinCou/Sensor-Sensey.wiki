@@ -6,7 +6,7 @@
 
 # Diagramme de séquence
 
-![sequence](https://github.com/user-attachments/assets/1b8e1d8d-fbdb-427e-9117-fc5c24b1d2b7)
+![sequence](https://github.com/user-attachments/assets/11459648-5529-4d75-9c33-b4005f57761e)
 
 # Branchements
 
