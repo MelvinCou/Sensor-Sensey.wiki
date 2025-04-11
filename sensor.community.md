@@ -12,6 +12,8 @@ Interface web de configuration
 
 # API
 
+Documentation : https://api.sensor.community/v1/push-sensor-data
+
 Exemple brut :
 
 ```http
