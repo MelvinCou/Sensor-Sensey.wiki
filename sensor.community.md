@@ -28,11 +28,11 @@ Content-Length: 219
     "sensordatavalues": [
         {
             "value_type": "temperature",
-            "value": "yo mon pote"
+            "value": "10"
         },
         {
             "value_type": "noise_LAeq",
-            "value": "hey"
+            "value": "30"
         }
     ]
 }
