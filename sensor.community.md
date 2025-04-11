@@ -9,3 +9,29 @@ Interface web de configuration
 - api (cibles vers lequel envoyer les données)
 
 ![image](https://github.com/user-attachments/assets/4d243aaa-cae6-4138-8dba-51718a2d0023)
+
+# API
+
+Exemple brut :
+
+```http
+POST /v1/push-sensor-data/ HTTP/1.1
+Host: api.sensor.community
+X-Sensor: esp32-1234
+X-Pin: 1
+Content-Type: application/json
+Content-Length: 219
+
+{
+    "sensordatavalues": [
+        {
+            "value_type": "temperature",
+            "value": "yo mon pote"
+        },
+        {
+            "value_type": "noise_LAeq",
+            "value": "hey"
+        }
+    ]
+}
+```
