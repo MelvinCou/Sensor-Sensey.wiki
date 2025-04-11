@@ -51,3 +51,7 @@ Content-Length: 219
     ]
 }
 ```
+
+Les résultats sont disponibles après quelques secondes d'attente :
+
+![image](https://github.com/user-attachments/assets/126b88c0-f8d4-4201-8652-f7c23a8ba3ff)
