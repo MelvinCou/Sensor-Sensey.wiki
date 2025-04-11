@@ -12,6 +12,20 @@ Interface web de configuration
 
 # API
 
+## Accès
+
+1. Se créer un compte : https://devices.sensor.community
+
+2. Se créer un capteur : https://devices.sensor.community/sensors
+
+![image](https://github.com/user-attachments/assets/7488d3d2-c571-4052-9738-e7b09eb0f4aa)
+
+Les paramètres les plus importants sont mis en évidence.
+
+3. Faire les appels (voir [Utilisation](#Utilisation))
+
+## Utilisation
+
 Documentation : https://api.sensor.community/v1/push-sensor-data
 
 Exemple brut :
