@@ -34,7 +34,7 @@ Exemple brut :
 POST /v1/push-sensor-data/ HTTP/1.1
 Host: api.sensor.community
 X-Sensor: esp32-123456
-X-Pin: 1
+X-Pin: 7
 Content-Type: application/json
 Content-Length: 219
 
