@@ -12,7 +12,7 @@
 
 Côté capteurs :
 
-![class](https://github.com/user-attachments/assets/d1d6b2d0-d0c9-4e8e-8f5d-3dafc7301fd6)
+![class](https://github.com/user-attachments/assets/a2b5ebbe-aad9-4a35-86b7-9cd8adbb2ef8)
 
 # Branchements
 
