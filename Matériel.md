@@ -16,6 +16,7 @@
   - https://www.duino.lk/product/inmp441-omnidirectional-microphone-module
   - exemple d'utilisation i2s : https://github.com/atomic14/esp32-i2s-mic-test/tree/main
   - tutoriel complet : https://dronebotworkshop.com/esp32-i2s
+  - Doc : https://www.tinytronics.nl/en/sensors/sound/inmp441-mems-microphone-i2s
 - Capteur de pression GY-BMP280
   - https://electro-proto.fr/capteurs-electroniques/4-capteur-de-temperature-et-de-pression-barometrique-numerique-bmp280-compatible-arduino-stm32-raspberry-3760373490644.html
 - 40x cables mâle-mâle
