@@ -16,4 +16,5 @@ Côté capteurs :
 
 # Branchements
 
-![sensor-sensei](https://github.com/user-attachments/assets/a16f9d39-1f7b-4249-ba77-895cab4f3cb6)
+![sensor-sensei](https://github.com/user-attachments/assets/91973176-2071-46aa-b0d6-16848849466f)
+
