@@ -8,6 +8,12 @@
 
 ![sequence](https://github.com/user-attachments/assets/11459648-5529-4d75-9c33-b4005f57761e)
 
+# Diagramme de classe
+
+Côté capteurs :
+
+![class](https://github.com/user-attachments/assets/d1d6b2d0-d0c9-4e8e-8f5d-3dafc7301fd6)
+
 # Branchements
 
 ![sensor-sensei](https://github.com/user-attachments/assets/5d7460a4-9d96-4a6d-bccd-6c9b0c165346)
