@@ -12,7 +12,7 @@
 - Capteur de poussière Waveshare
   - Doc : https://www.waveshare.com/wiki/Dust_Sensor
   - Exemple de code : https://files.waveshare.com/upload/2/2a/Dust-Sensor-code.7z
-- Capteur de bruit INMP 441
+- Capteur de bruit INMP 441 MEMS
   - https://www.duino.lk/product/inmp441-omnidirectional-microphone-module
   - exemple d'utilisation i2s : https://github.com/atomic14/esp32-i2s-mic-test/tree/main
   - tutoriel complet : https://dronebotworkshop.com/esp32-i2s
