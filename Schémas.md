@@ -2,7 +2,7 @@
 
 # Infrastructure
 
-![architecture](https://github.com/user-attachments/assets/65760179-7551-4868-afcf-9e8020161741)
+![architecture](https://github.com/user-attachments/assets/d2e8c930-73ed-4eb1-8d94-5e3a8e0442a3)
 
 # Diagramme de séquence
 
