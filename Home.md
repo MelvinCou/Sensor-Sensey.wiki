@@ -6,3 +6,4 @@ Bienvenue sur le wiki !
 - [LoRa](https://github.com/MelvinCou/Sensor-Sensey/wiki/LoRa)
 - [Matériel](https://github.com/MelvinCou/Sensor-Sensey/wiki/Mat%C3%A9riel)
 - [Schémas](https://github.com/MelvinCou/Sensor-Sensey/wiki/Sch%C3%A9mas)
+- [sensor.community](https://github.com/MelvinCou/Sensor-Sensey/wiki/sensor.community)
