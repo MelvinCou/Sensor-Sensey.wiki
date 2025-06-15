@@ -33,6 +33,6 @@ Non testée.
 Essayer avec RadioLib :  
 https://github.com/jgromes/RadioLib/blob/master/examples/SX126x/SX126x_PingPong/SX126x_PingPong.ino
 
-Malheureusement sans succès dan sun premier temps.
+Malheureusement sans succès dans un premier temps.
 
 Fonctionne après avoir utilisé la détection automatique du soc https://github.com/radiolib-org/RadioBoards
